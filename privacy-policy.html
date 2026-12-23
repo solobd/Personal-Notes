@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — Personal Notes</title>
+<meta name="description" content="Privacy Policy for Personal Notes by Syntax Studio BD.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={darkMode:'media',theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif']},colors:{ink:'#17141f',muted:'#5c566b',line:'#e6e2ef',brand:'#5b21b6'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Fallback if Tailwind CDN is unreachable */
+body{font-family:Inter,system-ui,sans-serif;margin:0;color:#17141f;background:#fff}
+header>div,main,footer>div{max-width:48rem;margin:0 auto;padding-left:1.25rem;padding-right:1.25rem}
+header{border-bottom:1px solid #e6e2ef}header>div{display:flex;justify-content:space-between;align-items:center;padding-top:1rem;padding-bottom:1rem}
+main{padding-top:2.5rem;padding-bottom:3.5rem}footer{border-top:1px solid #e6e2ef}footer>div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding-top:1.5rem;padding-bottom:1.5rem;color:#5c566b;font-size:.875rem}
+h1{font-size:2rem;letter-spacing:-.02em;margin:0}h2{font-size:1.125rem;margin:0}
+p{line-height:1.75}ul{line-height:1.75;padding-left:1.5rem}
+a{color:#5b21b6}
+@media(prefers-color-scheme:dark){body{background:#12101a;color:#f4f4f5}header,footer{border-color:rgba(255,255,255,.1)}}
+</style>
+</head>
+<body class="bg-white text-ink antialiased dark:bg-[#12101a] dark:text-zinc-100">
+<header class="border-b border-line dark:border-white/10">
+  <div class="mx-auto flex max-w-3xl items-center justify-between px-5 py-4">
+    <div class="flex items-center gap-3">
+      <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-brand text-white">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+      </div>
+      <div class="leading-tight"><p class="font-semibold">Personal Notes</p><p class="text-xs text-muted dark:text-zinc-400">Syntax Studio BD</p></div>
+    </div>
+    <span class="text-sm text-muted dark:text-zinc-400">Privacy Policy</span>
+  </div>
+</header>
+
+<main class="mx-auto max-w-3xl px-5 py-10 sm:py-14">
+  <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Privacy Policy</h1>
+  <p class="mt-3 text-muted dark:text-zinc-400">Last updated: 22 December 2026</p>
+  <p class="mt-6 leading-7 text-zinc-700 dark:text-zinc-300">Personal Notes is built so that your notes belong to you. The app stores notes on your device and, only if you turn it on, keeps an encrypted backup in your own Google Drive. We operate no server for this app and we never receive your notes.</p>
+
+  <div class="mt-8 grid gap-px overflow-hidden rounded-xl border border-line bg-line dark:border-white/10 dark:bg-white/10 sm:grid-cols-3">
+    <div class="bg-white p-5 dark:bg-[#171423]"><p class="font-semibold">No data collection</p><p class="mt-1 text-sm leading-6 text-muted dark:text-zinc-400">No accounts with us, no analytics, no ads, no tracking.</p></div>
+    <div class="bg-white p-5 dark:bg-[#171423]"><p class="font-semibold">Encrypted backup</p><p class="mt-1 text-sm leading-6 text-muted dark:text-zinc-400">AES-256-GCM encryption on your device before anything is uploaded.</p></div>
+    <div class="bg-white p-5 dark:bg-[#171423]"><p class="font-semibold">Your Drive, hidden folder</p><p class="mt-1 text-sm leading-6 text-muted dark:text-zinc-400">Backup lives in the app's private folder in your Google Drive.</p></div>
+  </div>
+
+  <div class="mt-12 space-y-10 leading-7 text-zinc-700 dark:text-zinc-300">
+    <section><h2 class="text-lg font-semibold text-ink dark:text-white">1. Who we are</h2>
+    <p class="mt-2">Personal Notes is developed by Md Golam Rasul (Syntax Studio BD), Satkhira, Bangladesh. This policy explains what data the app handles and how.</p></section>
+
+    <section><h2 class="text-lg font-semibold text-ink dark:text-white">2. Data we collect</h2>
+    <p class="mt-2"><strong class="text-ink dark:text-white">We collect no personal data.</strong> In particular:</p>
+    <ul class="mt-2 list-disc space-y-1 pl-6">
+      <li>Notes (title, body, category) are stored locally on your device.</li>
+      <li>Your app-lock PIN is stored only as a salted hash on your device, never in plain text and never uploaded.</li>
+      <li>Your recovery passphrase is stored encrypted on your device using Android Keystore and is never uploaded anywhere.</li>
+    </ul></section>
+
+    <section><h2 class="text-lg font-semibold text-ink dark:text-white">3. Google Drive backup</h2>
+    <p class="mt-2">If you sign in with Google, the app requests only the <code class="rounded bg-zinc-100 px-1.5 py-0.5 text-sm dark:bg-white/10">drive.appdata</code> permission. That gives access solely to a hidden, app-specific folder in your own Google Drive. The app cannot see, read, or modify any of your other Drive files.</p>
+    <ul class="mt-2 list-disc space-y-1 pl-6">
+      <li>Your backup is encrypted on your device (AES-256-GCM, key derived from your recovery passphrase with PBKDF2) before upload. Only the encrypted file is uploaded, so neither we nor Google can read it.</li>
+      <li>Your Google account email is displayed in the app only so you can see which account is connected. It is not sent to us.</li>
+      <li>You can disconnect the app at any time in your Google Account settings. Deleting its hidden app data there permanently removes the backup.</li>
+    </ul></section>
+
+    <section><h2 class="text-lg font-semibold text-ink dark:text-white">4. Permissions</h2>
+    <ul class="mt-2 list-disc space-y-1 pl-6">
+      <li><strong class="text-ink dark:text-white">Microphone</strong> — only when you tap voice input, to convert speech to text through your device's speech recognition service. The app does not record or store audio.</li>
+      <li><strong class="text-ink dark:text-white">Biometric</strong> — optional fingerprint unlock, handled entirely by Android. The app never receives fingerprint data.</li>
+      <li><strong class="text-ink dark:text-white">Internet</strong> — only for Google sign-in and Drive backup/sync.</li>
+      <li><strong class="text-ink dark:text-white">Files</strong> — only the files you explicitly choose to import (.txt/.json) or export.</li>
+    </ul></section>
+
+    <section><h2 class="text-lg font-semibold text-ink dark:text-white">5. Data sharing</h2>
+    <p class="mt-2">We do not sell, rent, or share your data. The only third party involved is Google, solely as storage provider for your encrypted backup when you enable it, under <a class="font-medium text-brand underline underline-offset-2 dark:text-violet-300" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p></section>
+
+    <section><h2 class="text-lg font-semibold text-ink dark:text-white">6. Your control and deletion</h2>
+    <ul class="mt-2 list-disc space-y-1 pl-6">
+      <li>Delete any note at any time. Permanent delete from Trash removes it completely.</li>
+      <li>Uninstalling the app removes all local data from your device.</li>
+      <li>To remove the Drive backup, disconnect Personal Notes in your Google Account's third-party access settings and delete its hidden app data.</li>
+      <li>If you lose your recovery passphrase, the encrypted backup cannot be recovered. By design, nobody — including us — can decrypt it.</li>
+    </ul></section>
+
+    <section><h2 class="text-lg font-semibold text-ink dark:text-white">7. Children</h2>
+    <p class="mt-2">Personal Notes is a general-purpose notes app. It collects no data from anyone, including children.</p></section>
+
+    <section><h2 class="text-lg font-semibold text-ink dark:text-white">8. Changes to this policy</h2>
+    <p class="mt-2">If this policy changes, the updated version will be published on this page with a new "Last updated" date. Material changes will also be noted in the app.</p></section>
+
+    <section><h2 class="text-lg font-semibold text-ink dark:text-white">9. Contact</h2>
+    <p class="mt-2">Questions about this policy or your privacy:</p>
+    <p class="mt-3 flex flex-wrap gap-3">
+      <a href="mailto:syntaxstudiobd@gmail.com" class="rounded-lg bg-brand px-5 py-2.5 font-medium text-white hover:bg-violet-800">syntaxstudiobd@gmail.com</a>
+      <a href="https://www.facebook.com/gr.2022.007" target="_blank" rel="noopener" class="rounded-lg border border-line px-5 py-2.5 font-medium hover:bg-zinc-50 dark:border-white/15 dark:hover:bg-white/5">Facebook</a>
+    </p></section>
+  </div>
+</main>
+
+<footer class="border-t border-line dark:border-white/10">
+  <div class="mx-auto flex max-w-3xl flex-wrap items-center justify-between gap-2 px-5 py-6 text-sm text-muted dark:text-zinc-400">
+    <span>© 2026 Syntax Studio BD</span><span>Personal Notes — your notes, only with you.</span>
+  </div>
+</footer>
+</body></html>
