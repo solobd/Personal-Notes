@@ -6,65 +6,88 @@
 <title>Terms of Service — Personal Notes</title>
 <meta name="description" content="Terms of Service for Personal Notes, a private offline-first Android notes app by Syntax Studio BD.">
 <script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: { brand: { DEFAULT: '#5b21b6', dark: '#2e1065', light: '#ede9fe', gold: '#ffd25a' } },
+        fontFamily: { sans: ['Segoe UI', 'Helvetica', 'Arial', 'sans-serif'] }
+      }
+    }
+  }
+</script>
 <style>
-  body{font-family:Georgia,'Times New Roman',serif;color:#1f2937;background:#fafafa;line-height:1.75}
-  h1,h2{font-family:Helvetica,Arial,sans-serif;color:#111827}
-  h1{font-size:2rem;font-weight:700;margin-bottom:.25rem}
-  h2{font-size:1.2rem;font-weight:700;margin:2rem 0 .5rem}
-  p,li{font-size:1.02rem}
-  ul{list-style:disc;padding-left:1.4rem}
-  a{color:#5b21b6;text-decoration:underline}
-  .wrap{max-width:760px;margin:0 auto;padding:3rem 1.25rem 4rem}
-  .meta{color:#6b7280;font-family:Helvetica,Arial,sans-serif;font-size:.92rem}
-  hr{border:none;border-top:1px solid #e5e7eb;margin:1.5rem 0}
+  /* Fallback so the design shows even if the Tailwind CDN cannot load */
+  body{margin:0;font-family:'Segoe UI',Helvetica,Arial,sans-serif;color:#1f2937;line-height:1.75;background:linear-gradient(180deg,#ede9fe,#f8fafc 340px)}
+  header{background:linear-gradient(120deg,#2e1065,#5b21b6 55%,#1478ff);color:#fff;text-align:center;padding:3.2rem 1.25rem 5.5rem}
+  header div{letter-spacing:.35em;font-size:.8rem;font-weight:700;color:#ffd25a;text-transform:uppercase}
+  header h1{margin:.6rem 0 .4rem;font-size:2.4rem;font-weight:800}
+  header p{margin:0;color:#ddd6fe}
+  main{max-width:820px;margin:-3.6rem auto 0;padding:0 1.1rem 3.5rem}
+  article{background:#fff;border-radius:20px;box-shadow:0 18px 45px rgba(46,16,101,.16);padding:2.4rem 2.6rem}
+  article>span{display:inline-block;background:#ede9fe;color:#5b21b6;font-weight:700;font-size:.85rem;padding:.3rem .9rem;border-radius:999px}
+  h2{font-size:1.22rem;font-weight:800;color:#111827;margin:2.1rem 0 .45rem;padding-left:.8rem;border-left:5px solid #5b21b6}
+  a{color:#5b21b6;font-weight:600}
+  @media(max-width:640px){article{padding:1.6rem 1.3rem}header h1{font-size:1.9rem}}
 </style>
 </head>
-<body>
-<main class="wrap">
-  <h1>Terms of Service — Personal Notes</h1>
-  <p class="meta">Last updated: 24 December 2026</p>
-  <hr>
-  <p>By installing or using Personal Notes ("the app"), you agree to these Terms of Service. If you do not agree, please do not use the app.</p>
+<body class="font-sans text-gray-800 leading-[1.75] bg-gradient-to-b from-violet-100 via-slate-50 to-slate-50 min-h-screen">
 
-  <h2>1. Who provides the app</h2>
-  <p>Personal Notes is developed by Md Golam Rasul (Syntax Studio BD), Satkhira, Bangladesh.</p>
+  <!-- Hero -->
+  <header class="bg-gradient-to-r from-brand-dark via-brand to-blue-600 text-white text-center px-5 pt-14 pb-24">
+    <div class="tracking-[0.35em] text-xs font-bold text-brand-gold uppercase">Syntax Studio BD</div>
+    <h1 class="mt-3 mb-2 text-4xl md:text-5xl font-extrabold leading-tight">Terms of Service</h1>
+    <p class="text-violet-200">Personal Notes — your notes belong to you.</p>
+  </header>
 
-  <h2>2. What the app does</h2>
-  <p>Personal Notes is a private, offline-first notes app for Android. Your notes are stored on your device. If you choose to sign in with Google, the app can keep an encrypted backup in a hidden, app-specific folder in your own Google Drive. We operate no server for this app and never receive your notes.</p>
+  <!-- Content card -->
+  <main class="max-w-3xl mx-auto px-4 pb-14 -mt-16">
+    <article class="bg-white rounded-3xl shadow-2xl shadow-violet-900/15 px-6 py-9 md:px-11 md:py-11">
+      <span class="inline-block bg-brand-light text-brand font-bold text-sm px-4 py-1.5 rounded-full">Last updated: 24 December 2026</span>
+      <p class="mt-5">By installing or using Personal Notes ("the app"), you agree to these Terms of Service. If you do not agree, please do not use the app.</p>
 
-  <h2>3. Your content and responsibility</h2>
-  <ul>
-    <li>Your notes belong to you. You are responsible for the content you create, store, import, or export with the app.</li>
-    <li>You agree to use the app only for lawful purposes.</li>
-    <li>You are responsible for keeping your device, app-lock PIN, biometric access, Google account, and recovery passphrase secure.</li>
-  </ul>
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">1. Who provides the app</h2>
+      <p>Personal Notes is developed by Md Golam Rasul (Syntax Studio BD), Satkhira, Bangladesh.</p>
 
-  <h2>4. Recovery passphrase and backups</h2>
-  <p>Backups are encrypted on your device with a key derived from your recovery passphrase. If you lose your recovery passphrase, the encrypted backup cannot be recovered — by design, nobody, including us, can decrypt it. We strongly recommend keeping a local export of important notes in a safe place outside the app.</p>
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">2. What the app does</h2>
+      <p>Personal Notes is a private, offline-first notes app for Android. Your notes are stored on your device. If you choose to sign in with Google, the app can keep an encrypted backup in a hidden, app-specific folder in your own Google Drive. We operate no server for this app and never receive your notes.</p>
 
-  <h2>5. Google Drive</h2>
-  <p>Drive backup is optional and uses your own Google account under Google's terms. The app requests only access to its own hidden app folder and cannot see or modify your other Drive files. You may disconnect the app at any time in your Google Account settings; deleting its hidden app data permanently removes the backup.</p>
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">3. Your content and responsibility</h2>
+      <ul class="list-disc pl-6 space-y-1">
+        <li>Your notes belong to you. You are responsible for the content you create, store, import, or export with the app.</li>
+        <li>You agree to use the app only for lawful purposes.</li>
+        <li>You are responsible for keeping your device, app-lock PIN, biometric access, Google account, and recovery passphrase secure.</li>
+      </ul>
 
-  <h2>6. Availability and changes</h2>
-  <p>We may update, change, or discontinue features of the app at any time. Because notes are stored on your device and backups in your own Drive, discontinuing the app does not give us access to your data.</p>
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">4. Recovery passphrase and backups</h2>
+      <p>Backups are encrypted on your device with a key derived from your recovery passphrase. If you lose your recovery passphrase, the encrypted backup cannot be recovered — by design, nobody, including us, can decrypt it.</p>
+      <div class="bg-amber-50 border border-amber-200 rounded-2xl px-5 py-4 mt-4">💡 We strongly recommend keeping a local export of important notes in a safe place outside the app, and storing your recovery passphrase somewhere safe.</div>
 
-  <h2>7. No warranty</h2>
-  <p>The app is provided "as is" and "as available", without warranties of any kind, express or implied, including fitness for a particular purpose and non-infringement. We do not guarantee that the app will always work without interruption or error, or that backups will always succeed.</p>
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">5. Google Drive</h2>
+      <p>Drive backup is optional and uses your own Google account under Google's terms. The app requests only access to its own hidden app folder and cannot see or modify your other Drive files. You may disconnect the app at any time in your Google Account settings; deleting its hidden app data permanently removes the backup.</p>
 
-  <h2>8. Limitation of liability</h2>
-  <p>To the maximum extent permitted by law, Syntax Studio BD and its developer are not liable for any loss of data, loss of profits, or other indirect or consequential damages arising from your use of, or inability to use, the app — including data loss caused by a lost recovery passphrase, device failure, or third-party service changes.</p>
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">6. Availability and changes</h2>
+      <p>We may update, change, or discontinue features of the app at any time. Because notes are stored on your device and backups in your own Drive, discontinuing the app does not give us access to your data.</p>
 
-  <h2>9. Intellectual property</h2>
-  <p>The app, its name, and its design are the property of Syntax Studio BD. These terms do not grant you any right to copy, modify, or redistribute the app except as permitted by law or by an open-source licence that may accompany parts of it.</p>
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">7. No warranty</h2>
+      <p>The app is provided "as is" and "as available", without warranties of any kind, express or implied, including fitness for a particular purpose and non-infringement. We do not guarantee that the app will always work without interruption or error, or that backups will always succeed.</p>
 
-  <h2>10. Privacy</h2>
-  <p>How the app handles data is described in our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">8. Limitation of liability</h2>
+      <p>To the maximum extent permitted by law, Syntax Studio BD and its developer are not liable for any loss of data, loss of profits, or other indirect or consequential damages arising from your use of, or inability to use, the app — including data loss caused by a lost recovery passphrase, device failure, or third-party service changes.</p>
 
-  <h2>11. Changes to these terms</h2>
-  <p>If these terms change, the updated version will be published on this page with a new "Last updated" date. Continuing to use the app after a change means you accept the updated terms.</p>
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">9. Intellectual property</h2>
+      <p>The app, its name, and its design are the property of Syntax Studio BD. These terms do not grant you any right to copy, modify, or redistribute the app except as permitted by law or by an open-source licence that may accompany parts of it.</p>
 
-  <h2>12. Contact</h2>
-  <p>Questions about these terms: <a href="mailto:syntaxstudiobd@gmail.com">syntaxstudiobd@gmail.com</a></p>
-</main>
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">10. Privacy</h2>
+      <p>How the app handles data is described in our <a class="text-brand font-semibold underline" href="privacy-policy.html">Privacy Policy</a>.</p>
+
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">11. Changes to these terms</h2>
+      <p>If these terms change, the updated version will be published on this page with a new "Last updated" date. Continuing to use the app after a change means you accept the updated terms.</p>
+
+      <h2 class="text-xl font-extrabold text-gray-900 mt-9 mb-2 pl-3 border-l-[5px] border-brand">12. Contact</h2>
+      <p>Questions about these terms: <a class="text-brand font-semibold underline" href="mailto:syntaxstudiobd@gmail.com">syntaxstudiobd@gmail.com</a></p>
+    </article>
+    <p class="text-center text-gray-500 text-sm mt-8"><span class="text-brand font-bold">Personal Notes</span> · Syntax Studio BD · Satkhira, Bangladesh</p>
+  </main>
 </body>
 </html>
